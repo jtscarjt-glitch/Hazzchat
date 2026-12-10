@@ -1,6 +1,5 @@
-
-name: Build HazzChat APK
-
+- name: Bangun APK
+  run: gradle assembleDebug --stacktrace
 on:
   workflow_dispatch:
   push:
