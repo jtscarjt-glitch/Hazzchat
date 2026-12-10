@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "198251983582",
+    "project_id": "hazzchat-5dfa7",
+    "storage_bucket": "hazzchat-5dfa7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198251983582:android:234ac63756775d410e884f",
+        "android_client_info": {
+          "package_name": "com.hazzchat.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQazRiMn56cdCJ-psSrXxjUJs3AgKG5F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
