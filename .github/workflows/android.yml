@@ -1,5 +1,6 @@
-- name: Bangun APK
-  run: gradle assembleDebug --stacktrace
+
+name: Build HazzChat APK
+
 on:
   workflow_dispatch:
   push:
@@ -26,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Bangun APK
-        run: gradle assembleDebug
+        run: gradle assembleDebug --stacktrace
 
       - name: Simpan APK
         uses: actions/upload-artifact@v4
